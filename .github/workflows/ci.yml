@@ -30,3 +30,22 @@ jobs:
           push: true
           # qram123 계정명 적용
           tags: qram123/smart-summary-app:latest
+
+  deploy:
+    needs: build-and-push
+    runs-on: self-hosted
+
+    steps:
+      - name: Stop old container
+        continue-on-error: true
+        run: docker stop smart-summary-app
+
+      - name: Remove old container
+        continue-on-error: true
+        run: docker rm smart-summary-app
+
+      - name: Pull latest image
+        run: docker pull qram123/smart-summary-app:latest
+
+      - name: Run new container
+        run: docker run -d --name smart-summary-app -p 8000:8000 -e HF_TOKEN="${{ secrets.HF_TOKEN }}" qram123/smart-summary-app:latest
