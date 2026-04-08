@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 가상환경
+venv/
+.venv/
+env/
+
+# 중요: API 키 유출 방지를 위해 환경변수 파일 무조건 무시
+.env
+
+# Git 파일
+.git/
+.github/
+
+# 정적(Mac 디렉토리 잔재 등)
+.DS_Store

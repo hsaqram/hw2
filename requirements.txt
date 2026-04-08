@@ -1,0 +1,10 @@
+fastapi==0.109.2
+uvicorn==0.27.1
+pydantic==2.6.1
+python-multipart==0.0.9
+scikit-learn
+networkx
+requests
+beautifulsoup4
+huggingface_hub
+python-dotenv
