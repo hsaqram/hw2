@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "hsaqram/hw2",
+  "pipelineDirectory": "hw2",
+  "workspaceDirectory": "hw2\\hw2",
+  "repositories": {
+    "hsaqram/hw2": {
+      "repositoryPath": "hw2\\hw2",
+      "lastRunOn": "04/08/2026 22:18:10 +09:00"
+    }
+  },
+  "lastRunOn": "04/08/2026 22:43:47 +09:00"
+}
